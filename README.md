@@ -406,12 +406,12 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 #### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
 
-<br>
+<br><br><br>
 
  <p align="center">
 <img src="https://github.com/user-attachments/assets/1b112019-95d5-4a4d-ae8c-53082d64b8ce" />
 
-<br><br><br>
+<br><br><br><br>
 
 <p align="center">  ────────────── 🔭⋆ ──────────────
 
