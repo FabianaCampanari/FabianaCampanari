@@ -408,9 +408,7 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 
 <br>
 
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
-
-
+### <p align="center"> <img src="https://github.com/user-attachments/assets/9116b279-7807-4f7f-abb4-c52eaa8d4bf5" />
 
 
 <br><br><br>
@@ -436,7 +434,7 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 
 #
 
-###### <p align="center"> Copyright 2026 Fabiana Campanari. Code released under the [MIT license.](https://github.com/FabianaCampanari/FabianaCampanari/blob/66325d147794b5fc4688d56e6b78e8cdf42946e4/LICENSE)
+###### <p align="center"> Copyright 2027 Fabiana Campanari. Code released under the [MIT license.](https://github.com/FabianaCampanari/FabianaCampanari/blob/66325d147794b5fc4688d56e6b78e8cdf42946e4/LICENSE)
 
 
 
