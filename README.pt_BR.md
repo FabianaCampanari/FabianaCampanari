@@ -434,14 +434,12 @@ A Tidsy continua redefinindo tendências na cena da moda brasileira.
 #### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
 
-<br>
-
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
-
-
-
-
 <br><br><br>
+
+ <p align="center">
+<img src="https://github.com/user-attachments/assets/1b112019-95d5-4a4d-ae8c-53082d64b8ce" />
+
+<br><br><br><br>
 
 <p align="center">  ────────────── 🔭⋆ ──────────────
 

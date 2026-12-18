@@ -406,14 +406,12 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 #### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
 
 
-<br>
-
-### <p align="center"> <img src="https://github.com/user-attachments/assets/517fc573-7607-4c5d-82a7-38383cc0537d" />
-
-
-
-
 <br><br><br>
+
+ <p align="center">
+<img src="https://github.com/user-attachments/assets/1b112019-95d5-4a4d-ae8c-53082d64b8ce" />
+
+<br><br><br><br>
 
 <p align="center">  ────────────── 🔭⋆ ──────────────
 
@@ -436,7 +434,7 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 
 #
 
-###### <p align="center"> Copyright 2026 Fabiana Campanari. Code released under the [MIT license.](https://github.com/FabianaCampanari/FabianaCampanari/blob/66325d147794b5fc4688d56e6b78e8cdf42946e4/LICENSE)
+###### <p align="center"> Copyright 2027 Fabiana Campanari. Code released under the [MIT license.](https://github.com/FabianaCampanari/FabianaCampanari/blob/66325d147794b5fc4688d56e6b78e8cdf42946e4/LICENSE)
 
 
 
