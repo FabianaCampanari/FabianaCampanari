@@ -408,8 +408,9 @@ The brand's unique prints have garnered the attention of Brazilian celebrities, 
 
 <br>
 
-### <p align="center"> <img src="https://github.com/user-attachments/assets/9116b279-7807-4f7f-abb4-c52eaa8d4bf5" />
+<img width="480" height="216" alt="eyes_fabiway_blue_glitter" src="https://github.com/user-attachments/assets/659366b8-a98f-4631-abcd-b4adbf2303a8" />
 
+<img width="480" height="216" alt="eyes_fabiway_stars_brow" src="https://github.com/user-attachments/assets/1b112019-95d5-4a4d-ae8c-53082d64b8ce" />
 
 <br><br><br>
 
