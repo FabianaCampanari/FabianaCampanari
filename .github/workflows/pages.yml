@@ -1,25 +1,52 @@
-name: Deploy presentation to GitHub Pages
+# -----------------------------------------------------------------------------
+# Deploy to GitHub Pages (flexible)
+#
+# What this workflow does:
+#   1. Runs on every push to "main" (and can be started manually).
+#   2. Builds a temporary "_publish" folder using one of two modes:
+#        - Mode A: if "site/index.html" exists, the whole "site/" folder
+#          (HTML, CSS, JS, images, etc.) is published.
+#        - Mode B: otherwise, if a root "index.html" exists, it is published
+#          together with common asset folders (css, js, assets, img, ...),
+#          copied only if they exist.
+#      If neither index file exists, the job fails with a clear message.
+#   3. Uploads "_publish" as the Pages artifact and deploys it.
+#
+# Why this design:
+#   - It works for tiny repositories (a single root index.html) and for
+#     larger sites (index.html plus many JS/CSS files inside "site/").
+#   - Other repository files (PDFs, docs, .github, etc.) are never published.
+#
+# Requirements:
+#   - Settings > Pages > Build and deployment > Source = "GitHub Actions".
+#   - Use relative paths in HTML (e.g. "css/style.css", not "/css/style.css")
+#     so the site works under project URLs such as
+#     https://<org>.github.io/<repo>/
+# -----------------------------------------------------------------------------
+
+name: Deploy to GitHub Pages
 
 on:
+  # Deploy on every push to main
   push:
     branches: [main]
-    paths:
-      - "site/**"
-      - ".github/workflows/pages.yml"
+  # Allow manual runs from the Actions tab
   workflow_dispatch:
 
+# Minimum permissions required by the Pages deployment actions
 permissions:
   contents: read
   pages: write
   id-token: write
 
+# Only one deployment at a time; a newer run cancels an older one
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
   deploy:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -27,13 +54,37 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Build publish folder (site/ or root index)
+        run: |
+          rm -rf _publish && mkdir _publish
+
+          if [ -f site/index.html ]; then
+            # Mode A: publish the entire site/ folder
+            echo "Mode: site/ folder"
+            cp -a site/. _publish/
+          elif [ -f index.html ]; then
+            # Mode B: publish the root index.html plus optional assets
+            echo "Mode: root index.html"
+            cp index.html _publish/
+            # Add more folder or file names here if needed
+            for item in css js assets img images fonts static favicon.ico CNAME; do
+              [ -e "$item" ] && cp -a "$item" _publish/ || true
+            done
+          else
+            echo "No site/index.html or index.html found" >&2
+            exit 1
+          fi
+
+          # Prevent Jekyll from ignoring files/folders that start with "_"
+          touch _publish/.nojekyll
+
       - name: Configure Pages
         uses: actions/configure-pages@v6
 
-      - name: Upload site/ as Pages artifact
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: _publish
 
       - name: Deploy
         id: deployment
